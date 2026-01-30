@@ -1,2 +1,11 @@
 Hello Git, Version 2
 first modify
+
+
+Edit files
+↓
+git status
+↓
+git add .
+↓
+git commit -m "what I changed"
